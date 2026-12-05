@@ -17,12 +17,7 @@ jobs:
         with:
           dotnet-version: '11.0.x'
       - run: 
-          dotnet restore "DBFacade2.csproj" 
-          dotnet restore "DBFacade.Odbc.csproj" 
-          dotnet restore "DBFacade.OleDb.csproj" 
-          dotnet restore "DBFacade.Oracle.csproj" 
-          dotnet restore "DBFacade.PostgeSQL.csproj" 
-          dotnet restore "DBFacade.SQLite.csproj"          
+          dotnet restore DBFacade.sln          
           dotnet build "DBFacade2.csproj" 
           dotnet build "DBFacade.Odbc.csproj" 
           dotnet build "DBFacade.OleDb.csproj" 
