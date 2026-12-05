@@ -12,11 +12,7 @@ jobs:
     runs-on: [windows-latest]
 
     steps:
-    - uses: actions/checkout@v2
-
-    - name: Restore NuGet packages
-      shell: bash
-      run: msbuild solution.sln /restore
+    - uses: actions/checkout@v2    
     
     - name: Setup MSBuild
       uses: microsoft/setup-msbuild@v1.1
@@ -28,6 +24,10 @@ jobs:
         
     - name: Restore dependencies
       run: dotnet restore DBFacade.sln
-    
+
+    - name: Restore NuGet packages
+      shell: bash
+      run: msbuild DBFacade.sln /restore
+      
     - name: Build Solution
       run: msbuild DBFacade.sln /p:Configuration=Release
