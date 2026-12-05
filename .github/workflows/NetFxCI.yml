@@ -11,14 +11,18 @@ jobs:
 
     runs-on: [windows-latest]
 
-    steps:
-    - uses: actions/checkout@v2    
-
-    - name: Setup .NET
+    steps:  
+    - name: CHECKOUT
+      uses: actions/checkout@v3
+      
+    - name: SETUP .NET
       uses: actions/setup-dotnet@v4
       with:
-        dotnet-version: '11.0.x'
+        dotnet-version: '11.0.x'  # or latest
         
-    - name: Restore and build
+    - name: RESTORE
+      run: dotnet restore DBFacade.sln && dotnet build DBFacade.sln
+    
+    - name: BUILD
       run: dotnet restore DBFacade.sln && dotnet build DBFacade.sln
 
