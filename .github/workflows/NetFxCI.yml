@@ -16,6 +16,18 @@ jobs:
       - uses: actions/setup-dotnet@v3
         with:
           dotnet-version: '11.0.x'
-      - run: dotnet restore DBFacade.sln && dotnet build "DBFacade2.csproj" "DBFacade.Odbc.csproj" "DBFacade.OleDb.csproj" "DBFacade.Oracle.csproj" "DBFacade.PostgeSQL.csproj" "DBFacade.SQLite.csproj"
+      - run: 
+          dotnet restore "DBFacade2.csproj" 
+          dotnet restore "DBFacade.Odbc.csproj" 
+          dotnet restore "DBFacade.OleDb.csproj" 
+          dotnet restore "DBFacade.Oracle.csproj" 
+          dotnet restore "DBFacade.PostgeSQL.csproj" 
+          dotnet restore "DBFacade.SQLite.csproj"          
+          dotnet build "DBFacade2.csproj" 
+          dotnet build "DBFacade.Odbc.csproj" 
+          dotnet build "DBFacade.OleDb.csproj" 
+          dotnet build "DBFacade.Oracle.csproj" 
+          dotnet build "DBFacade.PostgeSQL.csproj" 
+          dotnet build "DBFacade.SQLite.csproj"
 
 
