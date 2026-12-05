@@ -12,17 +12,33 @@ jobs:
     runs-on: [windows-latest]
 
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-dotnet@v3
+      - name: CHECKOUT
+        uses: actions/checkout@v3
+      
+      - name: SETUP .NET
+        uses: actions/setup-dotnet@v3
         with:
           dotnet-version: '11.0.x'
-      - run: 
-          dotnet restore DBFacade.sln          
-          dotnet build "DBFacade2.csproj" 
-          dotnet build "DBFacade.Odbc.csproj" 
-          dotnet build "DBFacade.OleDb.csproj" 
-          dotnet build "DBFacade.Oracle.csproj" 
-          dotnet build "DBFacade.PostgeSQL.csproj" 
-          dotnet build "DBFacade.SQLite.csproj"
+
+      - name: RESTORE
+        run: dotnet restore DBFacade.sln
+
+      - name: BUILD DBFacade2
+        run: dotnet build DBFacade2.csproj
+
+      - name: BUILD DBFacade.Odbc
+        run: dotnet build DBFacade.Odbc.csproj
+
+      - name: BUILD DBFacade.OleDb
+        run: dotnet build DBFacade.OleDb.csproj
+
+      - name: BUILD DBFacade.Oracle
+        run: dotnet build DBFacade.Oracle.csproj
+
+      - name: BUILD DBFacade.PostgeSQL
+        run: dotnet build DBFacade.PostgeSQL.csprojroj
+
+      - name: BUILD DBFacade.SQLite
+        run: dotnet build DBFacade.SQLite.csproj
 
 
