@@ -23,22 +23,22 @@ jobs:
       - name: RESTORE
         run: dotnet restore DBFacade.sln
 
-      - name: BUILD DBFacade2
-        run: dotnet build DBFacade2/DBFacade2.csproj
+      - name: BUILD DbFacade2
+        run: dotnet build DbFacade2/DbFacade2.csproj
 
-      - name: BUILD DBFacade.Odbc
-        run: dotnet build DBFacade.Odbc/DBFacade.Odbc.csproj
+      - name: BUILD DbFacade.Odbc
+        run: dotnet build DbFacade.Odbc/DbFacade.Odbc.csproj
 
-      - name: BUILD DBFacade.OleDb
-        run: dotnet build DBFacade.OleDb/DBFacade.OleDb.csproj
+      - name: BUILD DbFacade.OleDb
+        run: dotnet build DBFacade.OleDb/DbFacade.OleDb.csproj
 
-      - name: BUILD DBFacade.Oracle
-        run: dotnet build DBFacade.Oracle/DBFacade.Oracle.csproj
+      - name: BUILD DbFacade.Oracle
+        run: dotnet build DbFacade.Oracle/DbFacade.Oracle.csproj
 
-      - name: BUILD DBFacade.PostgeSQL
-        run: dotnet build DBFacade.PostgeSQL/DBFacade.PostgeSQL.csproj
+      - name: BUILD DbFacade.PostgeSQL
+        run: dotnet build DbFacade.PostgeSQL/DbFacade.PostgeSQL.csproj
 
-      - name: BUILD DBFacade.SQLite
-        run: dotnet build DBFacade.SQLite/DBFacade.SQLite.csproj
+      - name: BUILD DbFacade.SQLite
+        run: dotnet build DbFacade.SQLite/DbFacade.SQLite.csproj
 
 
