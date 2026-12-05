@@ -20,5 +20,5 @@ jobs:
         dotnet-version: '11.0.x'
         
     - name: Restore and build
-      run: dotnet restore && dotnet build DBFacade.solution
+      run: dotnet restore DBFacade.sln && dotnet build DBFacade.sln
 
