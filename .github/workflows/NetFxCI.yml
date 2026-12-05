@@ -36,7 +36,7 @@ jobs:
         run: dotnet build DbFacade.Oracle/DbFacade.Oracle.csproj
 
       - name: BUILD DbFacade.PostgeSQL
-        run: dotnet build DbFacade.PostgeSQL/DbFacade.PostgeSQL.csproj
+        run: dotnet build DbFacade.PostgreSQL/DbFacade.PostgreSQL.csproj
 
       - name: BUILD DbFacade.SQLite
         run: dotnet build DbFacade.SQLite/DbFacade.SQLite.csproj
