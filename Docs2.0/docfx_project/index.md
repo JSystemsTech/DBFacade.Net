@@ -78,9 +78,8 @@ _layout: landing
 		    <li class="list-group-item d-flex justify-content-between align-items-center"><a href="https://nuget.org/packages/DbFacade"><img src="https://img.shields.io/badge/Targets-.NetFramework 4.7.2-blue" alt="Targets"></a></li>
 		    <li class="list-group-item d-flex justify-content-between align-items-center"><a href="https://nuget.org/packages/DbFacade"><img src="https://img.shields.io/badge/Targets-.NetFramework 4.8-blue" alt="Targets"></a></li>
 		    <li class="list-group-item d-flex justify-content-between align-items-center"><a href="https://nuget.org/packages/DbFacade"><img src="https://img.shields.io/badge/Targets-.NetFramework 4.8.1-blue" alt="Targets"></a></li>
-		    <li class="list-group-item d-flex justify-content-between align-items-center"><a href="https://nuget.org/packages/DbFacade"><img src="https://img.shields.io/badge/Targets-.NET 8.0-blue" alt="Targets"></a></li>
-		    <li class="list-group-item d-flex justify-content-between align-items-center"><a href="https://nuget.org/packages/DbFacade"><img src="https://img.shields.io/badge/Targets-.NET 9.0-blue" alt="Targets"></a></li>
 		    <li class="list-group-item d-flex justify-content-between align-items-center"><a href="https://nuget.org/packages/DbFacade"><img src="https://img.shields.io/badge/Targets-.NET 10.0-blue" alt="Targets"></a></li>
+		    <li class="list-group-item d-flex justify-content-between align-items-center"><a href="https://nuget.org/packages/DbFacade"><img src="https://img.shields.io/badge/Targets-.NET 11.0-blue" alt="Targets"></a></li>
 		    <li class="list-group-item d-flex justify-content-between align-items-center"><a href="https://nuget.org/packages/DbFacade"><img src="https://img.shields.io/badge/Targets-.NET Standard 2.1-blue" alt="Targets"></a></li>
 		    <li class="list-group-item d-flex justify-content-between align-items-center"><a href="https://www.nuget.org/stats/packages/DbFacade?groupby=Version"><img src="https://img.shields.io/nuget/dt/DbFacade?label=Downloads" alt="DownloadCount"></a></li>
 		  </ul>

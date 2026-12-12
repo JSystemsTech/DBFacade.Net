@@ -2,6 +2,14 @@
 
 # [2.x.x](#tab/Dbfacade2)
 
+## 2.2.0
+
+### Features Depreciated/Removed
+- Depreciate support for .NET8 and .NET9. 
+
+### Features Added
+- Add Support for .NET11.
+
 ## 2.1.0
 
 ### Features Depreciated/Removed

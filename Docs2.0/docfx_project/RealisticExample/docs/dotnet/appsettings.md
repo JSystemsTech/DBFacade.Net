@@ -1,0 +1,1 @@
+[!code-json[](~/RealisticExample/ProjectFiles/dotnet/appsettings.json)]

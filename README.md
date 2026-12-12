@@ -46,7 +46,7 @@ Install-Package DbFacade.PostgreSQL
 ## Documentation
 Read full Documentation [Here](https://jsystemstech.github.io/DBFacade.Net/index.html)
 
-## Utilities 
+## Utilities (depreciated for version 2.x.x and above)
 DbFacade depends on the NuGet Package DbFacade.Utils.
 DbFacade.Utils is a set of Utilities useful for data parseing. 
 

@@ -1,0 +1,1 @@
+[!code-csharp[](~/RealisticExample/ProjectFiles/dotnet/Services/ApplicationLoggerExtensions.cs)]

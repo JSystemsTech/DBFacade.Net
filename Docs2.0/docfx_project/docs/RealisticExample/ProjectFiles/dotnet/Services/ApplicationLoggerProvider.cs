@@ -23,17 +23,20 @@ namespace RealisticExampleProject.Services
     [ProviderAlias("ApplicationLogger")]
     public class ApplicationLoggerProvider : ILoggerProvider, IApplicationLoggerProvider, IDisposable
     {
-        private ApplicationLoggerConfiguration _config;
+        private ApplicationLoggerConfiguration Config { get; set; }
         private readonly LogLevel _logLevel;
         private readonly ConcurrentDictionary<string, ApplicationLogger> _loggers =
             new ConcurrentDictionary<string, ApplicationLogger>(StringComparer.OrdinalIgnoreCase);
-        private volatile bool _isDisposing;
 
         public ApplicationLoggerProvider(
-            IOptionsMonitor<ApplicationLoggerConfiguration> pipeOption,
+            IOptionsMonitor<ApplicationLoggerConfiguration> configurationMonitor,
             IOptions<LoggerFilterOptions> filterOptions)
         {
-            _config = pipeOption.CurrentValue;
+            Config = configurationMonitor.CurrentValue;
+            configurationMonitor.OnChange(newConfig =>
+            {
+                Config = newConfig;
+            });
             var provider = filterOptions?.Value.Rules.FirstOrDefault(r => r.ProviderName != null && r.ProviderName.Equals("ApplicationLogger", StringComparison.OrdinalIgnoreCase));
             _logLevel = provider?.LogLevel ?? LogLevel.Error;
             
@@ -62,7 +65,6 @@ namespace RealisticExampleProject.Services
         #region IDisposable implementation
         public void Dispose()
         {
-            _isDisposing = true;
             _loggers.Clear();            
         }
         #endregion
